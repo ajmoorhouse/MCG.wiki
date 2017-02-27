@@ -9,4 +9,4 @@
 * 1 x momentary panel-mount pushbutton
 * 4 x LEDs (red/green?)
 * 5 x knobs to suit pots
-* front panel - laser-cut 3mm acrylic
+* front panel - laser-cut 3mm acrylic? http://www.razorlab.co.uk use spare bits as blanks
