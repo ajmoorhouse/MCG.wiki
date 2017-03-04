@@ -1,4 +1,4 @@
-## The MCG: an Arduino-based Eurorack clock generator with 3 x dividers/multipliers
+## The MCG: an Arduino-based Eurorack Master Clock Generator with 3 x dividers/multipliers
 
 * Use [David Haillant's Eurorack stripboard](https://www.tindie.com/products/dhaillant/eurorack-stripboard-pcb/)
 * There is space on these for 5 pots or jacks.
