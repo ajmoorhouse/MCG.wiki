@@ -1,9 +1,11 @@
 ## Arduino-based Eurorack clock generator with 3 x dividers/multipliers
 
 * Use [David Haillant's Eurorack stripboard](https://www.tindie.com/products/dhaillant/eurorack-stripboard-pcb/)
-* There is space on these for 5 pots or jacks
-* Stripboard is used for the 5 pots; jacks & LEDs panel-mounted and hand-wired.
-* 6HP
+* There is space on these for 5 pots or jacks.
+* The stripboard is used for the 5 pots; jacks & LEDs panel-mounted and hand-wired.
+* Arduino Nano just about fits on the stripboard.
+* Nano accepts 12v VIN and provides 5v for pots (that means the circuit can be tested when powered by USB - don't connect Eurorack power at the same time though).
+* 6HP panel size
 
 ## Controls
 * **Pot 1:** clock speed coarse 
@@ -15,7 +17,5 @@
 * **LED 1, 2, 3, 4:** visual clock indicator (2, 3 & 4 possibly bi-colour: green for mult, red for divide)
 
 ## Issues and questions
-1. An Arduino Nano can just about fit on the stripboard
-1. Nano accepts 12v in VIN
-1. Nano provides 5v for pots (can test when powered by USB - don't connect Eurorack power at the same time though)
 1. Can the LEDs be "serialised" with the clock pulse?
+1. What is a useful/acceptable range of clock speed?
