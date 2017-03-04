@@ -6,7 +6,8 @@
 * Useful guides to sizes of holes https://www.muffwiggler.com/forum/viewtopic.php?t=24571 and https://www.muffwiggler.com/forum/viewtopic.php?t=3527&highlight=
 * [This](https://www.muffwiggler.com/forum/viewtopic.php?t=78248&highlight=) says add 0.5mm to holes for PCB mount and use exact for panel mount 
 * Eurorack Panel dimensions http://www.doepfer.de/a100_man/a100m_e.htm
-* Front Panel Designer - 2mm alu; Razorlab - 3mm acrylic
+* Front Panel Designer - 2mm alu
+* Razorlab (Inkscape) - 3mm black acrylic. Added a few blanks too, £16.93
 * 6HP should be enough with pots & jacks aligned, LEDs above. 30.14mm wide according to FPD.
 
 ### Pots
