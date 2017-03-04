@@ -7,17 +7,18 @@
 * [This](https://www.muffwiggler.com/forum/viewtopic.php?t=78248&highlight=) says add 0.5mm to holes for PCB mount and use exact for panel mount 
 * Eurorack Panel dimensions http://www.doepfer.de/a100_man/a100m_e.htm
 * Front Panel Designer - 2mm alu; Razorlab - 3mm acrylic
-* 6HP should be enough with pots & jacks aligned, LEDs above
+* 6HP should be enough with pots & jacks aligned, LEDs above. 30.14mm wide according to FPD.
 
 ### Pots
 * Pot hole diameter: 7.5mm
-* Davies 1900h knobs 12mm diameter, allow 1mm from side of panel therefore centre for pots is 7mm from side of panel
-
-### LEDs
-* LED hole diameter: 5mm!
+* Davies 1900h knobs 12mm diameter, allow 2mm from side of panel therefore centre for pots is 8mm from LHS of panel (DX)
 
 ### Jacks
 * Jack hole diameter: 6.5mm
+* Size of nut 8mm, but width of jack is 9mm. Allow 2mm from RHS of panel therefore centre for jacks is 6.5mm from RHS of panel, or 23.64 from LHS (DX)
+
+### LEDs
+* LED hole diameter: 5mm!
 
 ## Stripboard dimensions
 * Distance between pot centres = 20.32mm
