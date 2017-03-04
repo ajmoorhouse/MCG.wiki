@@ -3,6 +3,7 @@
 * Use [David Haillant's Eurorack stripboard](https://www.tindie.com/products/dhaillant/eurorack-stripboard-pcb/)
 * There is space on these for 5 pots or jacks
 * Stripboard is used for the 5 pots; jacks & LEDs panel-mounted and hand-wired.
+* 6HP
 
 ## Controls
 * **Pot 1:** clock speed coarse 
