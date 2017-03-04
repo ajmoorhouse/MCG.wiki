@@ -9,4 +9,4 @@
 * 1 x momentary panel-mount [pushbutton](https://www.bitsbox.co.uk/index.php?main_page=product_info&cPath=116_129_131&products_id=897) (7mm mounting hole)
 * 4 x [LEDs, red/green, 5mm](https://uk.rs-online.com/web/p/visible-leds/2471167/)
 * 5 x knobs to suit pots - Thonk Davies clone
-* front panel - see References
+* front panel - see [[References|References, Useful etc]]
