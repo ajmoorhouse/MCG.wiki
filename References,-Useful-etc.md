@@ -1,6 +1,7 @@
 ## Code
 * Multitasking code, OOP etc tutorial: https://learn.adafruit.com/multi-tasking-the-arduino-part-1?view=all
 * Using millis() https://www.muffwiggler.com/forum/viewtopic.php?t=48597&highlight=
+* [BPM/millisecond calculator](http://testtone.com/calculators/delay-time-calculator)
 
 ## Panel
 * Useful guides to sizes of holes https://www.muffwiggler.com/forum/viewtopic.php?t=24571 and https://www.muffwiggler.com/forum/viewtopic.php?t=3527&highlight=
