@@ -18,7 +18,10 @@
 * Size of nut 8mm, but width of jack is 9mm. Allow 2mm from RHS of panel therefore centre for jacks is 6.5mm from RHS of panel, or 23.64 from LHS (DX)
 
 ### LEDs
-* LED hole diameter: 5mm!
+* Hole diameter: 5mm!
+
+### Pushbutton
+* Hole diameter: 7mm
 
 ## Stripboard dimensions
 * Distance between pot centres = 20.32mm
