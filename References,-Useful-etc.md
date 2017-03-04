@@ -8,11 +8,14 @@
 * Eurorack Panel dimensions http://www.doepfer.de/a100_man/a100m_e.htm
 * Front Panel Designer - 2mm alu; Razorlab - 3mm acrylic
 * 6HP should be enough with pots & jacks aligned, LEDs above
+
 ### Pots
 * Pot hole diameter: 7.5mm
 * Davies 1900h knobs 12mm diameter, allow 1mm from side of panel therefore centre for pots is 7mm from side of panel
+
 ### LEDs
 * LED hole diameter: 5mm!
+
 ### Jacks
 * Jack hole diameter: 6.5mm
 
