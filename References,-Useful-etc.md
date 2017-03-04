@@ -8,7 +8,6 @@
 * Eurorack Panel dimensions http://www.doepfer.de/a100_man/a100m_e.htm
 * Front Panel Designer - 2mm alu
 * Razorlab (Inkscape) - 3mm black acrylic. Added a few blanks too, £16.93
-* 6HP should be enough with pots & jacks aligned, LEDs above. 30.14mm wide according to FPD.
 
 ### Pots
 * Pot hole diameter: 7.5mm
