@@ -3,6 +3,7 @@
 * Using millis() https://www.muffwiggler.com/forum/viewtopic.php?t=48597&highlight=
 * [BPM/millisecond calculator](http://testtone.com/calculators/delay-time-calculator)
 * [Debouncing](https://programmingelectronics.com/tutorial-19-debouncing-a-button-with-arduino-old-version/)
+* [Clock generator from post on MW](https://bitbucket.org/thx2112/clock-generator-tile/src/61ec4c41dc2e10cf3dc513ea4178bf70ad72a4af/syn85-ClockGenerator2.ino?at=master&fileviewer=file-view-default)
 
 ## Panel
 * Useful guides to sizes of holes https://www.muffwiggler.com/forum/viewtopic.php?t=24571 and https://www.muffwiggler.com/forum/viewtopic.php?t=3527&highlight=
